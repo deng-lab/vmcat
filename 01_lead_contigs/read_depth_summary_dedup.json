@@ -1,0 +1,294 @@
+{
+ "AZJ1": {
+  "contig": "AZJ1_V__NODE_94_length_30774_cov_59.433936-cat_1",
+  "length": 30774,
+  "whole": {
+   "mean": 187.7,
+   "median": 167,
+   "min": 11,
+   "max": 388,
+   "zero": 0,
+   "n": 30774
+  },
+  "genes": {
+   "holin_1": {
+    "mean": 160.7,
+    "median": 160,
+    "min": 149,
+    "max": 176,
+    "zero": 0,
+    "n": 243
+   },
+   "holin_2": {
+    "mean": 210.1,
+    "median": 224,
+    "min": 151,
+    "max": 253,
+    "zero": 0,
+    "n": 198
+   },
+   "endolysin": {
+    "mean": 168.4,
+    "median": 164,
+    "min": 127,
+    "max": 233,
+    "zero": 0,
+    "n": 1020
+   },
+   "orf22": {
+    "mean": 149.5,
+    "median": 149,
+    "min": 135,
+    "max": 165,
+    "zero": 0,
+    "n": 579
+   },
+   "orf23": {
+    "mean": 162.8,
+    "median": 164,
+    "min": 150,
+    "max": 172,
+    "zero": 0,
+    "n": 258
+   },
+   "cbh": {
+    "mean": 166.1,
+    "median": 165,
+    "min": 134,
+    "max": 196,
+    "zero": 0,
+    "n": 975
+   },
+   "orf25": {
+    "mean": 208.4,
+    "median": 206,
+    "min": 151,
+    "max": 254,
+    "zero": 0,
+    "n": 300
+   },
+   "orf26": {
+    "mean": 157.3,
+    "median": 151,
+    "min": 132,
+    "max": 188,
+    "zero": 0,
+    "n": 231
+   },
+   "integrase": {
+    "mean": 141.5,
+    "median": 143,
+    "min": 109,
+    "max": 170,
+    "zero": 0,
+    "n": 1137
+   },
+   "sie": {
+    "mean": 168.2,
+    "median": 169,
+    "min": 147,
+    "max": 193,
+    "zero": 0,
+    "n": 654
+   }
+  },
+  "junction": {
+   "cbh_start_cross30": 247,
+   "cbh_start_cross50": 143,
+   "cbh_start_cross70": 24,
+   "cbh_end_cross30": 282,
+   "cbh_end_cross50": 175,
+   "cbh_end_cross70": 35
+  },
+  "softclip_left": [
+   [
+    26581,
+    276
+   ],
+   [
+    22969,
+    250
+   ],
+   [
+    17209,
+    231
+   ],
+   [
+    16873,
+    226
+   ],
+   [
+    22707,
+    171
+   ],
+   [
+    16579,
+    153
+   ]
+  ],
+  "softclip_right": [
+   [
+    23274,
+    327
+   ],
+   [
+    30774,
+    285
+   ],
+   [
+    18639,
+    282
+   ],
+   [
+    17252,
+    259
+   ],
+   [
+    18072,
+    223
+   ],
+   [
+    16767,
+    203
+   ]
+  ]
+ },
+ "G23J": {
+  "contig": "G23J_8062V__NODE_17_length_41882_cov_3.759902-cat_1",
+  "length": 41882,
+  "whole": {
+   "mean": 18.1,
+   "median": 18,
+   "min": 0,
+   "max": 36,
+   "zero": 3,
+   "n": 41882
+  },
+  "genes": {
+   "integrase": {
+    "mean": 16.5,
+    "median": 16,
+    "min": 9,
+    "max": 24,
+    "zero": 0,
+    "n": 1143
+   },
+   "orf4": {
+    "mean": 10.1,
+    "median": 10,
+    "min": 7,
+    "max": 14,
+    "zero": 0,
+    "n": 255
+   },
+   "orf5": {
+    "mean": 11.2,
+    "median": 12,
+    "min": 6,
+    "max": 16,
+    "zero": 0,
+    "n": 687
+   },
+   "transposase": {
+    "mean": 18.1,
+    "median": 18,
+    "min": 13,
+    "max": 32,
+    "zero": 0,
+    "n": 1164
+   },
+   "cbh": {
+    "mean": 15.4,
+    "median": 15,
+    "min": 9,
+    "max": 29,
+    "zero": 0,
+    "n": 975
+   },
+   "endolysin": {
+    "mean": 20.3,
+    "median": 20,
+    "min": 10,
+    "max": 31,
+    "zero": 0,
+    "n": 1014
+   },
+   "orf9": {
+    "mean": 21.3,
+    "median": 21,
+    "min": 14,
+    "max": 27,
+    "zero": 0,
+    "n": 126
+   },
+   "holin": {
+    "mean": 15.8,
+    "median": 16,
+    "min": 10,
+    "max": 21,
+    "zero": 0,
+    "n": 270
+   }
+  },
+  "junction": {
+   "cbh_start_cross30": 14,
+   "cbh_start_cross50": 6,
+   "cbh_start_cross70": 0,
+   "cbh_end_cross30": 3,
+   "cbh_end_cross50": 3,
+   "cbh_end_cross70": 0
+  },
+  "softclip_left": [
+   [
+    7377,
+    15
+   ],
+   [
+    26577,
+    7
+   ],
+   [
+    26922,
+    6
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    41167,
+    3
+   ],
+   [
+    7391,
+    2
+   ]
+  ],
+  "softclip_right": [
+   [
+    41882,
+    10
+   ],
+   [
+    7454,
+    8
+   ],
+   [
+    26738,
+    4
+   ],
+   [
+    7451,
+    3
+   ],
+   [
+    41283,
+    3
+   ],
+   [
+    7450,
+    2
+   ]
+  ]
+ }
+}

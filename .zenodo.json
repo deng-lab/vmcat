@@ -1,0 +1,39 @@
+{
+  "title": "vmcat: viral-vector provenance data, screening thresholds, and 166-leaf phylogeny for phage-encoded bile salt hydrolase (cbh) loci",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Deng, Li",
+      "affiliation": "Technical University of Munich (TUM), Central Institute of Infection Prevention (ZIP)",
+      "orcid": "0000-0003-0225-0663"
+    },
+    {
+      "name": "Ru, Jinlong",
+      "affiliation": "Technical University of Munich (TUM)",
+      "orcid": "0000-0002-6757-6018"
+    }
+  ],
+  "keywords": [
+    "bacteriophage",
+    "auxiliary metabolic genes",
+    "bile salt hydrolase",
+    "cbh",
+    "gut virome"
+  ],
+  "description": "Versioned verification dataset of phage-encoded bile salt hydrolase (cbh, EC 3.5.1.24) loci from human fecal virus-like particle metagenomes and public viral catalogs. Includes two viral-vector-verified temperate phage contigs (30.8 kb AZJ1_V__NODE_94 at median 167x VLP depth and 41.9 kb G23J_8062V__NODE_17 at median 18x VLP depth), predicted CDS sets, sister-phage OP745419 collinearity, GC profile, deduplicated read-depth and junction-read summaries, two-stage viral-vector screening thresholds across six pathways and UHGV v1.0, and the 166-leaf ML phylogeny with AU topology tests.",
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s43018-023-00669-x",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.ebi.ac.uk/ena/browser/view/PRJEB53547",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

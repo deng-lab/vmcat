@@ -1,0 +1,13 @@
+contig	bp	n_genes	n_phrog	phrog_frac	v_median	n_vscore_ge_8	group
+G23J_8062V__NODE_17_length_41882_cov_3.759902-cat_1	41882	55	47	0.855	10.0	26	control_cbh
+AZJ1_V__NODE_94_length_30774_cov_59.433936-cat_1	30774	39	27	0.692	10.0	19	control_cbh
+MixRN7_V4__NODE_162_length_5358_cov_1.916524-cat_2	5358	8	1	0.125	3.38	2	control_cbh
+G21F_7947_V5__NODE_1044_length_6600_cov_1.823104-cat_2	6600	8	0	0.0	2.57	2	control_cbh
+G21F_7878_V2__NODE_516_length_10358_cov_1.447022-cat_2	10358	9	4	0.444	5.02	3	target
+AZV1_V__NODE_72_length_37530_cov_2.196067-cat_2	37530	27	8	0.296	1.2	7	target
+G01M_8653_V__NODE_68_length_43734_cov_6.658485-cat_2	43734	40	11	0.275	1.57	11	target
+BAX2_V__NODE_311_length_6941_cov_1.447238-cat_2	6941	5	1	0.2	0.47	1	target
+BAF3_V__NODE_17_length_77772_cov_3.675859-cat_2	77772	91	17	0.187	2.57	23	target
+G23J_7936V__NODE_211_length_8736_cov_1.773764-cat_2	8736	9	1	0.111	1.03	2	target
+AZP2_V__NODE_31_length_50125_cov_11.742874-cat_4	50125	42	4	0.095	0.7	6	target
+G21F_7946_V4__NODE_72_length_10699_cov_1.468585-cat_2	10699	15	0	0.0	0.28	2	target

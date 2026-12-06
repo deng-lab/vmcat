@@ -1,0 +1,73 @@
+{
+  "dataset": "vmcat",
+  "release_version": "1.0.0",
+  "cohort_protein_denominator": 160352,
+  "cohort_contig_denominator": 5326,
+  "candidate_enzymes_screened": "16 non-cbh candidate enzymes + cbh positive control across 6 immunomodulatory pathways",
+  "pathways_screened": [
+    "bile_acid_transformation (cbh positive control, hdhA, bai operon)",
+    "butyrate_terminal (buk, but/atoA)",
+    "butyrate_upstream (bcd, hbd, etfAB)",
+    "indole (tnaA)",
+    "phenyllactate (fldH/fldA)",
+    "GABA (gadB)"
+  ],
+  "gate_1a_contig_level_thresholds": {
+    "min_contig_length_bp": 25000,
+    "min_phrog_phage_gene_fraction": 0.5,
+    "min_checkamg_median_vscore": 8.0,
+    "pilot_contigs_evaluated": 12,
+    "pilot_contigs_passing_gate_1a": 2,
+    "failed_breakdown": {
+      "short_unassignable_cbh_fragments": 2,
+      "bacterial_dna_butyrate_contigs": 8
+    }
+  },
+  "gate_1b_junction_read_verification_on_passing_contigs": {
+    "scope": "Applied exclusively to contigs passing Gate 1a",
+    "min_junction_spanning_reads_ge30bp": 1,
+    "passing_contigs_evaluated": 2,
+    "passing_contigs_confirmed": 2,
+    "verified_contigs": [
+      {
+        "contig": "AZJ1_V__NODE_94_length_30774_cov_59.433936-cat_1",
+        "length_bp": 30774,
+        "median_vlp_depth": 167,
+        "phrog_fraction": 0.692,
+        "median_vscore": 10.0,
+        "genomad_virus_score": 0.972,
+        "genomad_hallmarks": 9,
+        "checkv_completeness_pct": 79.6,
+        "checkv_contamination_pct": 0.0,
+        "seam_21058_cross_reads_ge30bp": 87,
+        "seam_21058_bridging_pairs": 33
+      },
+      {
+        "contig": "G23J_8062V__NODE_17_length_41882_cov_3.759902-cat_1",
+        "length_bp": 41882,
+        "median_vlp_depth": 18,
+        "phrog_fraction": 0.855,
+        "median_vscore": 10.0,
+        "checkv_completeness_pct": 100.0,
+        "cbh_start_6282_cross_reads_ge30bp": 9,
+        "cbh_start_6282_bridging_pairs": 3
+      }
+    ]
+  },
+  "cohort_read_level_prevalence": {
+    "vlp_libraries_scanned": 157,
+    "assignable_patients": 53,
+    "intact_phage_cbh_libraries": 3,
+    "intact_phage_cbh_patients": 3,
+    "transplant_centers": 2,
+    "attP_excised_vlp_libraries": 2,
+    "attP_excised_patients": 2
+  },
+  "uhgv_catalog_screen": {
+    "uhgv_genomes_screened": 873994,
+    "substrate_gate_hits": 59,
+    "vector_gate_passing_genomes": 10,
+    "vector_gate_passing_votus": 7,
+    "dtr_closed_genomes": 5
+  }
+}

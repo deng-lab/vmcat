@@ -1,0 +1,479 @@
+IQ-TREE 3.1.2 built May 17 2026
+
+Input file name: trimmed.faa
+Type of analysis: tree reconstruction
+Random seed number: 28117
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 166 sequences with 274 amino-acid sites
+Number of constant sites: 7 (= 2.55474% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 7 (= 2.55474% of all sites)
+Number of parsimony informative sites: 261
+Number of distinct site patterns: 274
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+I+R5
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+FreeRate with 5 categories
+Proportion of invariable sites: 0.0152
+Site proportion and rates:  (0.0750,0.1063) (0.2302,0.3055) (0.3047,0.6177) (0.2685,1.4026) (0.1064,3.3545)
+
+ Category  Relative_rate  Proportion
+  0         0              0.0152
+  1         0.1063         0.0750
+  2         0.3055         0.2302
+  3         0.6177         0.3047
+  4         1.4026         0.2685
+  5         3.3545         0.1064
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -29596.7776 (s.e. 1115.6969)
+Unconstrained log-likelihood (without tree): -1537.9971
+Number of free parameters (#branches + #model parameters): 338
+Akaike information criterion (AIC) score: 59869.5551
+Corrected Akaike information criterion (AICc) score: 289033.5551
+Bayesian information criterion (BIC) score: 61090.7924
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 338
+Sample size (n, alignment length): 274
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 41.2986
+Sum of internal branch lengths: 18.6403 (45.1354% of tree length)
+
+WARNING: 16 near-zero internal branches (<0.0036) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'UHGV-0005376_61' is drawn at root
+
++**UHGV-0005376_61
+|
+|                                                              +**UHGV-0199112_35
+|                                                           +**|
+|                                                           |  |  +**UHGV-0206947_34
+|                                                           |  +**|
+|                                                           |     +**GTDB__NZ_FRBP01000016.1_3486_4457
+|                                                        +--|
+|                                                        |  +**HOST__GUT_GENOME095515__GUT_GENOME095515_02044
+|                                                     +--|
+|                                                     |  |     +**UHGV-1359284_36
+|                                                     |  |  +--|
+|                                                     |  |  |  +**MGV__MGV-GENOME-0278931_36
+|                                                     |  +--|
+|                                                     |     +--UHGV-1971230_27
+|                                                  +--|
+|                                                  |  +--HOST__GUT_GENOME001312__GUT_GENOME001312_01269
+|                                               +--|
+|                                               |  |  +**HOST__GUT_GENOME000586__GUT_GENOME000586_03216
+|                                               |  +--|
+|                                               |     +**GTDB__NZ_FRBP01000003.1_3145_4116
+|                                            +--|
+|                                            |  |  +--GTDB__JAFQBM010000001.1_65109_66080
+|                                            |  +--|
+|                                            |     |  +--GTDB__CAJUBR010000045.1_1865_894
+|                                            |     +--|
+|                                            |        +--GTDB__CASEML010000162.1_6817_7788
+|                                         +--|
+|                                         |  |                             +**MGV__MGV-GENOME-0348167_2
+|                                         |  |                          +--|
+|                                         |  |                          |  +**HOST__GUT_GENOME001297__GUT_GENOME001297_03639
+|                                         |  |                       +--|
+|                                         |  |                       |  +--HOST__GUT_GENOME000166__GUT_GENOME000166_02348
+|                                         |  |                    +--|
+|                                         |  |                    |  |     +--MGV__MGV-GENOME-0276168_24
+|                                         |  |                    |  |  +--|
+|                                         |  |                    |  |  |  +--HOST__GUT_GENOME000166__GUT_GENOME000166_03214
+|                                         |  |                    |  +--|
+|                                         |  |                    |     +--GTDB__JAEDML010000145.1_112_1074
+|                                         |  |                 +--|
+|                                         |  |                 |  +--GTDB__CANQQG010000045.1_3620_2649
+|                                         |  |              +--|
+|                                         |  |              |  |  +--GTDB__CANQSB010000056.1_11749_10778
+|                                         |  |              |  +--|
+|                                         |  |              |     +--GTDB__CANREB010000014.1_51839_50880
+|                                         |  |           +--|
+|                                         |  |           |  |     +--GTDB__JAGBBP010000007.1_1603_632
+|                                         |  |           |  |  +--|
+|                                         |  |           |  |  |  +--GTDB__CANRAZ010000020.1_3213_4181
+|                                         |  |           |  +--|
+|                                         |  |           |     +--GTDB__CANRMT010000022.1_26352_27323
+|                                         |  |        +--|
+|                                         |  |        |  |  +--GTDB__CANQSA010000002.1_93329_92358
+|                                         |  |        |  +--|
+|                                         |  |        |     |  +--GTDB__CANRIR010000023.1_3798_4769
+|                                         |  |        |     +--|
+|                                         |  |        |        +--GTDB__CANRKY010000003.1_48844_47873
+|                                         |  |     +--|
+|                                         |  |     |  |           +--GTDB__JAUNGM010000010.1_51860_52831
+|                                         |  |     |  |        +--|
+|                                         |  |     |  |        |  +--GTDB__JAUNGD010000068.1_11944_12915
+|                                         |  |     |  |     +--|
+|                                         |  |     |  |     |  +--GTDB__JAUNGB010000009.1_23621_24592
+|                                         |  |     |  |  +--|
+|                                         |  |     |  |  |  +--GTDB__URMF01000001.1_62871_61900
+|                                         |  |     |  +--|
+|                                         |  |     |     +--GTDB__URUY01000007.1_76136_75165
+|                                         |  |  +--|
+|                                         |  |  |  |  +--GTDB__JAFUIR010000019.1_48124_49095
+|                                         |  |  |  +--|
+|                                         |  |  |     |     +--GTDB__CABRLU010000036.1_2836_3807
+|                                         |  |  |     |  +--|
+|                                         |  |  |     |  |  +--GTDB__CATYEA010000197.1_2880_3851
+|                                         |  |  |     +--|
+|                                         |  |  |        +--GTDB__CAMENQ010000001.1_12402_11431
+|                                         |  +**|
+|                                         |     |              +--GTDB__SVEO01000004.1_6884_5925
+|                                         |     |           +--|
+|                                         |     |           |  +--GTDB__CALWNA010000178.1_15620_16591
+|                                         |     |        +--|
+|                                         |     |        |  +--GTDB__JAFUQM010000042.1_3937_2966
+|                                         |     |     +--|
+|                                         |     |     |  |  +--GTDB__JAXJSH010000055.1_6327_7298
+|                                         |     |     |  +--|
+|                                         |     |     |     |  +--GTDB__CAJTRZ010000001.1_114391_113420
+|                                         |     |     |     +--|
+|                                         |     |     |        +--GTDB__CANPET010000246.1_2148_1177
+|                                         |     |  +--|
+|                                         |     |  |  +--GTDB__JAFSDJ010000075.1_102805_101834
+|                                         |     +--|
+|                                         |        |        +--GTDB__JAEDCQ010000023.1_12159_11188
+|                                         |        |     +--|
+|                                         |        |     |  +--GTDB__JAGBBZ010000023.1_69807_70778
+|                                         |        |  +--|
+|                                         |        |  |  +--GTDB__JAUNDN010000007.1_67423_68394
+|                                         |        +--|
+|                                         |           +--GTDB__JAFSBX010000110.1_31614_30625
+|                                      +**|
+|                                      |  |        +--GTDB__SVFK01000006.1_114906_115877
+|                                      |  |     +--|
+|                                      |  |     |  |  +--GTDB__CANRJU010000137.1_6551_5580
+|                                      |  |     |  +--|
+|                                      |  |     |     +--GTDB__CANRMI010000003.1_109179_108208
+|                                      |  |  +**|
+|                                      |  |  |  |           +--GTDB__JAFLRN010000056.1_3860_4828
+|                                      |  |  |  |        +--|
+|                                      |  |  |  |        |  +--GTDB__CANQLX010000002.1_71387_72355
+|                                      |  |  |  |     +--|
+|                                      |  |  |  |     |  |  +--GTDB__CANQSE010000239.1_995_1951
+|                                      |  |  |  |     |  +--|
+|                                      |  |  |  |     |     +--GTDB__CANRIM010000003.1_74397_73441
+|                                      |  |  |  |  +--|
+|                                      |  |  |  |  |  +--GTDB__CANRAU010000020.1_35739_36707
+|                                      |  |  |  +--|
+|                                      |  |  |     +--GTDB__CANRMC010000006.1_39249_40217
+|                                      |  +--|
+|                                      |     +--GTDB__CAMWYM010000026.1_13123_14094
+|                                   +--|
+|                                   |  +--GTDB__JAFUKH010000027.1_37381_38352
+|                                +--|
+|                                |  |  +--GTDB__JAFLSW010000010.1_49649_48684
+|                                |  +--|
+|                                |     |  +--GTDB__ONAZ01000001.1_93184_92213
+|                                |     +--|
+|                                |        |  +--GTDB__CACXFW010000103.1_206_1171
+|                                |        +--|
+|                                |           +--GTDB__CAMKEX010000281.1_3142_2177
+|                             +--|
+|                             |  +--GTDB__CALWLN010000164.1_21583_20612
+|                          +--|
+|                          |  |     +--GTDB__CADCRD010000145.1_1178_207
+|                          |  |  +--|
+|                          |  |  |  |     +--GTDB__NZ_AZFT01000006.1_27647_28606
+|                          |  |  |  |  +--|
+|                          |  |  |  |  |  +--GTDB__NZ_CP123639.1_556384_555413
+|                          |  |  |  +--|
+|                          |  |  |     |  +--GTDB__NZ_AYYW01000037.1_57708_58679
+|                          |  |  |     +--|
+|                          |  |  |        +--GTDB__NZ_BCVJ01000114.1_203_1177
+|                          |  +--|
+|                          |     |     +--GTDB__JAEDAG010000004.1_12991_12020
+|                          |     |  +--|
+|                          |     |  |  |  +--GTDB__NZ_AZDU01000036.1_6875_7846
+|                          |     |  |  +--|
+|                          |     |  |     |  +--GTDB__NZ_BOCG01000414.1_1644_2615
+|                          |     |  |     +--|
+|                          |     |  |        +--GTDB__NZ_CALVGT010000051.1_10616_9645
+|                          |     +--|
+|                          |        +--GTDB__NZ_FOPI01000022.1_30295_29336
+|                       +**|
+|                       |  |     +--GTDB__NZ_BCQB01000026.1_9131_10102
+|                       |  |  +--|
+|                       |  |  |  +--GTDB__NZ_CP147250.1_2814199_2815170
+|                       |  +--|
+|                       |     +--GTDB__NZ_JXLB01000001.1_155806_156777
+|                    +--|
+|                    |  |                                      +**MGV__MGV-GENOME-0219335_1
+|                    |  |                                   +--|
+|                    |  |                                   |  +**MGV__MGV-GENOME-0319437_1
+|                    |  |                                +**|
+|                    |  |                                |  +**MGV__MGV-GENOME-0372114_1
+|                    |  |                             +**|
+|                    |  |                             |  +**MGV__MGV-GENOME-0343774_103
+|                    |  |                          +**|
+|                    |  |                          |  |  +**MGV__MGV-GENOME-0333042_1
+|                    |  |                          |  +--|
+|                    |  |                          |     +**MGV__MGV-GENOME-0283623_1
+|                    |  |                       +**|
+|                    |  |                       |  +**MGV__MGV-GENOME-0278947_1
+|                    |  |                    +--|
+|                    |  |                    |  +**HOST__GUT_GENOME142522__GUT_GENOME142522_00999
+|                    |  |                 +--|
+|                    |  |                 |  +**MGV__MGV-GENOME-0295212_2
+|                    |  |              +--|
+|                    |  |              |  |  +**CBH_BIFL2
+|                    |  |              |  +--|
+|                    |  |              |     +--CBH_BIFLN
+|                    |  |           +--|
+|                    |  |           |  |              +**MGV__MGV-GENOME-0232472_46
+|                    |  |           |  |           +--|
+|                    |  |           |  |           |  +**MGV__MGV-GENOME-0231942_46
+|                    |  |           |  |        +--|
+|                    |  |           |  |        |  |  +--MGV__MGV-GENOME-0275990_50
+|                    |  |           |  |        |  +--|
+|                    |  |           |  |        |     +**MGV__MGV-GENOME-0127585_32
+|                    |  |           |  |     +**|
+|                    |  |           |  |     |  +**MGV__MGV-GENOME-0159944_2
+|                    |  |           |  |  +--|
+|                    |  |           |  |  |  +**HOST__GUT_GENOME143514__GUT_GENOME143514_00856
+|                    |  |           |  +--|
+|                    |  |           |     +---CBH_BIFA0
+|                    |  |        +--|
+|                    |  |        |  |  +--CBH_LACAI
+|                    |  |        |  +--|
+|                    |  |        |     +--CBH_LACGA
+|                    |  |     +--|
+|                    |  |     |  |                                  +--HOST__GUT_GENOME096063__GUT_GENOME096063_00340
+|                    |  |     |  |              +-------------------|
+|                    |  |     |  |              |                   +--PAC_PECAS
+|                    |  |     |  |           +**|
+|                    |  |     |  |           |  |                                                +--ASAH1_BALAS
+|                    |  |     |  |           |  |                                             +--|
+|                    |  |     |  |           |  |                                             |  +--ASAH1_BOVIN
+|                    |  |     |  |           |  |                                          +--|
+|                    |  |     |  |           |  |                                          |  |  +--ASAH1_HETGA
+|                    |  |     |  |           |  |                                          |  +--|
+|                    |  |     |  |           |  |                                          |     |  +--ASAH1_MOUSE
+|                    |  |     |  |           |  |                                          |     +--|
+|                    |  |     |  |           |  |                                          |        +--ASAH1_RAT
+|                    |  |     |  |           |  |                                       +--|
+|                    |  |     |  |           |  |                                       |  |     +--ASAH1_HUMAN
+|                    |  |     |  |           |  |                                       |  |  +--|
+|                    |  |     |  |           |  |                                       |  |  |  +--ASAH1_PANTR
+|                    |  |     |  |           |  |                                       |  +--|
+|                    |  |     |  |           |  |                                       |     +--ASAH1_MACFA
+|                    |  |     |  |           |  |                                  +----|
+|                    |  |     |  |           |  |                                  |    |  +----ASAH1_CAEEL
+|                    |  |     |  |           |  |                                  |    +--|
+|                    |  |     |  |           |  |                                  |       +-------ASAH2_CAEEL
+|                    |  |     |  |           |  |                               +**|
+|                    |  |     |  |           |  |                               |  |          +--NAAA_CAVPO
+|                    |  |     |  |           |  |                               |  |       +--|
+|                    |  |     |  |           |  |                               |  |       |  |  +--NAAA_MOUSE
+|                    |  |     |  |           |  |                               |  |       |  +--|
+|                    |  |     |  |           |  |                               |  |       |     +--NAAA_RAT
+|                    |  |     |  |           |  |                               |  |    +--|
+|                    |  |     |  |           |  |                               |  |    |  +--NAAA_RABIT
+|                    |  |     |  |           |  |                               |  +----|
+|                    |  |     |  |           |  |                               |       +--NAAA_HUMAN
+|                    |  |     |  |           |  +-------------------------------|
+|                    |  |     |  |           |                                  +-------NAAA_CAEEL
+|                    |  |     |  |        +--|
+|                    |  |     |  |        |  +---PAC_LYSSH
+|                    |  |     |  |     +--|
+|                    |  |     |  |     |  +-----------Y284L_PBCV1
+|                    |  |     |  |  +--|
+|                    |  |     |  |  |  +---PAC_BACSU
+|                    |  |     |  +--|
+|                    |  |     |     +--CBH_CLOPE
+|                    |  |  +--|
+|                    |  |  |  +--GTDB__NZ_AYYT01000012.1_40381_39422
+|                    |  +--|
+|                    |     |                 +--GTDB__JAHLFT010000007.1_54331_55275
+|                    |     |              +--|
+|                    |     |              |  |  +--GTDB__CAJMMO010000001.1_184019_184963
+|                    |     |              |  +--|
+|                    |     |              |     +--GTDB__NZ_BALY01000044.1_9421_8477
+|                    |     |           +--|
+|                    |     |           |  |  +--GTDB__NZ_AZFM01000007.1_1039_86
+|                    |     |           |  +--|
+|                    |     |           |     |     +--GTDB__NZ_AZEL01000083.1_24963_23989
+|                    |     |           |     |  +--|
+|                    |     |           |     |  |  |        +--GTDB__NZ_AZFO01000002.1_29380_30354
+|                    |     |           |     |  |  |     +--|
+|                    |     |           |     |  |  |     |  +--GTDB__NZ_CP139575.1_945434_946408
+|                    |     |           |     |  |  |  +--|
+|                    |     |           |     |  |  |  |  +--GTDB__NZ_CP072197.1_1318501_1319475
+|                    |     |           |     |  |  +--|
+|                    |     |           |     |  |     +--GTDB__NZ_CP017706.1_1988807_1987833
+|                    |     |           |     +--|
+|                    |     |           |        +--GTDB__NZ_ML136898.1_14367_13402
+|                    |     |        +--|
+|                    |     |        |  |     +--GTDB__NZ_VLLR01000001.1_1024947_1025903
+|                    |     |        |  |  +--|
+|                    |     |        |  |  |  +--GTDB__NZ_CALPCQ010000020.1_26935_27891
+|                    |     |        |  +--|
+|                    |     |        |     +--GTDB__NZ_JBCLTD010000008.1_68005_67031
+|                    |     |     +--|
+|                    |     |     |  |        +--GTDB__JAHLFK010000004.1_22155_23117
+|                    |     |     |  |     +--|
+|                    |     |     |  |     |  |     +--GTDB__NZ_CP081855.1_1010653_1011609
+|                    |     |     |  |     |  |  +--|
+|                    |     |     |  |     |  |  |  +--GTDB__NZ_CANDNW010000007.1_63940_62966
+|                    |     |     |  |     |  +--|
+|                    |     |     |  |     |     +--GTDB__NZ_CANCWK010000035.1_3619_4593
+|                    |     |     |  |  +--|
+|                    |     |     |  |  |  +--GTDB__NZ_FTOY01000011.1_693165_692191
+|                    |     |     |  +--|
+|                    |     |     |     |  +--GTDB__NZ_JACIVB010000012.1_31928_30954
+|                    |     |     |     +--|
+|                    |     |     |        |  +--GTDB__NZ_JACIVF010000053.1_145492_146466
+|                    |     |     |        +--|
+|                    |     |     |           |  +--GTDB__NZ_BMDS01000002.1_177095_178069
+|                    |     |     |           +--|
+|                    |     |     |              |  +--GTDB__NZ_JAJGTZ010000044.1_47718_48680
+|                    |     |     |              +--|
+|                    |     |     |                 +--GTDB__NZ_LN887312.1_63918_62974
+|                    |     |  +--|
+|                    |     |  |  |     +--GTDB__DXFH01000018.1_1716_2669
+|                    |     |  |  |  +--|
+|                    |     |  |  |  |  +--GTDB__NZ_JQBW01000010.1_628302_627349
+|                    |     |  |  +--|
+|                    |     |  |     |        +--GTDB__DXAD01000111.1_10881_9910
+|                    |     |  |     |     +**|
+|                    |     |  |     |     |  +--GTDB__NZ_CAKPYE010000002.1_247875_246892
+|                    |     |  |     |  +--|
+|                    |     |  |     |  |  +--GTDB__NZ_CALPCI010000001.1_547050_546067
+|                    |     |  |     +--|
+|                    |     |  |        +--GTDB__NZ_GG698807.1_85968_84985
+|                    |     +--|
+|                    |        |  +--GTDB__NZ_AZFK01000085.1_1829_849
+|                    |        +--|
+|                    |           +--GTDB__NZ_CANCWQ010000009.1_4549_5526
+|                 +--|
+|                 |  |     +**CBH_LACPL
+|                 |  |  +--|
+|                 |  |  |  +--GTDB__NZ_CP039121.1_143322_144278
+|                 |  +--|
+|                 |     +--GTDB__NZ_KE136351.1_29805_28834
+|              +--|
+|              |  +--GTDB__NZ_JALAHI010000061.1_1473_502
+|           +--|
+|           |  +--GTDB__NZ_JARJAP010000005.1_10583_9612
+|        +--|
+|        |  |  +**HOST__GUT_GENOME103721__GUT_GENOME103721_00471
+|        |  +--|
+|        |     +**GTDB__NZ_CP118962.1_428454_429425
+|     +--|
+|     |  +--GTDB__NZ_JAAKDW010000026.1_11944_10973
+|  +--|
+|  |  |  +**UHGV-0474209_17
+|  |  +--|
+|  |     +**CAND__B_G23J
++**|
+|  +**UHGV-2177238_22
+|
+|     +**CAND__A_AZJ1
+|  +--|
+|  |  +--GTDB__NZ_CP118955.1_875243_876214
++**|
+   +**HOST__GUT_GENOME141586__GUT_GENOME141586_01911
+
+Tree in newick format:
+
+(UHGV-0005376_61:0.0000011704,(((((((((((((((((((((UHGV-0199112_35:0.0000011704,(UHGV-0206947_34:0.0000011704,GTDB__NZ_FRBP01000016.1_3486_4457:0.0000011704):0.0000011704):0.0036271542,HOST__GUT_GENOME095515__GUT_GENOME095515_02044:0.0000011704):0.0077070963,((UHGV-1359284_36:0.0000011704,MGV__MGV-GENOME-0278931_36:0.0000011704):0.0110049655,UHGV-1971230_27:0.0073909229):0.0069652955):0.0146656791,HOST__GUT_GENOME001312__GUT_GENOME001312_01269:0.0079603842):0.0703538571,(HOST__GUT_GENOME000586__GUT_GENOME000586_03216:0.0000011704,GTDB__NZ_FRBP01000003.1_3145_4116:0.0035815988):0.0882089775):0.0812271353,(GTDB__JAFQBM010000001.1_65109_66080:0.1628716916,(GTDB__CAJUBR010000045.1_1865_894:0.1201546680,GTDB__CASEML010000162.1_6817_7788:0.1040316594):0.0242315771):0.0370626907):0.0152354541,((((((((((MGV__MGV-GENOME-0348167_2:0.0000011704,HOST__GUT_GENOME001297__GUT_GENOME001297_03639:0.0000011704):0.0597811191,HOST__GUT_GENOME000166__GUT_GENOME000166_02348:0.0705267848):0.1269851512,((MGV__MGV-GENOME-0276168_24:0.1572844907,HOST__GUT_GENOME000166__GUT_GENOME000166_03214:0.2044094820):0.0764568619,GTDB__JAEDML010000145.1_112_1074:0.0778179865):0.0636296292):0.0805745093,GTDB__CANQQG010000045.1_3620_2649:0.1703677631):0.0269186072,(GTDB__CANQSB010000056.1_11749_10778:0.0423769434,GTDB__CANREB010000014.1_51839_50880:0.0558902775):0.0857629998):0.0305633814,((GTDB__JAGBBP010000007.1_1603_632:0.2483973040,GTDB__CANRAZ010000020.1_3213_4181:0.1008659996):0.0266711152,GTDB__CANRMT010000022.1_26352_27323:0.1085877028):0.0203653588):0.0206708515,(GTDB__CANQSA010000002.1_93329_92358:0.1690082433,(GTDB__CANRIR010000023.1_3798_4769:0.0497817075,GTDB__CANRKY010000003.1_48844_47873:0.0479847170):0.0681881451):0.0150741593):0.0190359539,((((GTDB__JAUNGM010000010.1_51860_52831:0.1146385973,GTDB__JAUNGD010000068.1_11944_12915:0.1067415623):0.0303355888,GTDB__JAUNGB010000009.1_23621_24592:0.1075416855):0.0564114190,GTDB__URMF01000001.1_62871_61900:0.1349292467):0.0425109954,GTDB__URUY01000007.1_76136_75165:0.1638636964):0.0164247436):0.0210229102,(GTDB__JAFUIR010000019.1_48124_49095:0.1480850490,((GTDB__CABRLU010000036.1_2836_3807:0.0583929377,GTDB__CATYEA010000197.1_2880_3851:0.0804510529):0.1204893176,GTDB__CAMENQ010000001.1_12402_11431:0.1299445827):0.0347350630):0.0133954703):0.0053277541,(((((GTDB__SVEO01000004.1_6884_5925:0.1750919332,GTDB__CALWNA010000178.1_15620_16591:0.1506749629):0.0455094155,GTDB__JAFUQM010000042.1_3937_2966:0.1572953967):0.0167173114,(GTDB__JAXJSH010000055.1_6327_7298:0.1244746442,(GTDB__CAJTRZ010000001.1_114391_113420:0.0632538564,GTDB__CANPET010000246.1_2148_1177:0.0580339415):0.1514696549):0.0154563843):0.0265483462,GTDB__JAFSDJ010000075.1_102805_101834:0.1460192227):0.0048026590,(((GTDB__JAEDCQ010000023.1_12159_11188:0.1705875103,GTDB__JAGBBZ010000023.1_69807_70778:0.1916106787):0.0230361310,GTDB__JAUNDN010000007.1_67423_68394:0.1057739642):0.0280543987,GTDB__JAFSBX010000110.1_31614_30625:0.1027655377):0.0236701991):0.0143238048):0.0000032720):0.0399745926,(((GTDB__SVFK01000006.1_114906_115877:0.1911170088,(GTDB__CANRJU010000137.1_6551_5580:0.1117443278,GTDB__CANRMI010000003.1_109179_108208:0.1761138166):0.0361955641):0.0083085812,((((GTDB__JAFLRN010000056.1_3860_4828:0.0687557700,GTDB__CANQLX010000002.1_71387_72355:0.1364739449):0.0303739112,(GTDB__CANQSE010000239.1_995_1951:0.0884417586,GTDB__CANRIM010000003.1_74397_73441:0.1127184666):0.0528781206):0.0309757383,GTDB__CANRAU010000020.1_35739_36707:0.0633013818):0.0788227374,GTDB__CANRMC010000006.1_39249_40217:0.1282714840):0.0583699198):0.0000032885,GTDB__CAMWYM010000026.1_13123_14094:0.1297024130):0.0337185711):0.0009159212,GTDB__JAFUKH010000027.1_37381_38352:0.2248181894):0.0385079952,(GTDB__JAFLSW010000010.1_49649_48684:0.1647192643,(GTDB__ONAZ01000001.1_93184_92213:0.1745606304,(GTDB__CACXFW010000103.1_206_1171:0.0590607443,GTDB__CAMKEX010000281.1_3142_2177:0.0509611750):0.0518297140):0.1096128509):0.0092502274):0.0137662973,GTDB__CALWLN010000164.1_21583_20612:0.1327696768):0.0720407635,((GTDB__CADCRD010000145.1_1178_207:0.2520603381,((GTDB__NZ_AZFT01000006.1_27647_28606:0.1803887985,GTDB__NZ_CP123639.1_556384_555413:0.2266499645):0.0370673363,(GTDB__NZ_AYYW01000037.1_57708_58679:0.0849963062,GTDB__NZ_BCVJ01000114.1_203_1177:0.1840518169):0.0403184026):0.1478809207):0.0892768788,((GTDB__JAEDAG010000004.1_12991_12020:0.1449877675,(GTDB__NZ_AZDU01000036.1_6875_7846:0.1395150527,(GTDB__NZ_BOCG01000414.1_1644_2615:0.0382226969,GTDB__NZ_CALVGT010000051.1_10616_9645:0.0603581373):0.0328382164):0.0623198460):0.2380420850,GTDB__NZ_FOPI01000022.1_30295_29336:0.2281761906):0.0864548263):0.0287123397):0.0220757471,((GTDB__NZ_BCQB01000026.1_9131_10102:0.1244605080,GTDB__NZ_CP147250.1_2814199_2815170:0.0876574241):0.0521387903,GTDB__NZ_JXLB01000001.1_155806_156777:0.1651634226):0.0699843551):0.0013003433,(((((((((((((MGV__MGV-GENOME-0219335_1:0.0000011704,MGV__MGV-GENOME-0319437_1:0.0000011704):0.0121643540,MGV__MGV-GENOME-0372114_1:0.0000011704):0.0000011704,MGV__MGV-GENOME-0343774_103:0.0000011704):0.0000011704,(MGV__MGV-GENOME-0333042_1:0.0000011704,MGV__MGV-GENOME-0283623_1:0.0000011704):0.0047343618):0.0000011704,MGV__MGV-GENOME-0278947_1:0.0000011704):0.0000011704,HOST__GUT_GENOME142522__GUT_GENOME142522_00999:0.0000011704):0.0121536340,MGV__MGV-GENOME-0295212_2:0.0000011704):0.0370883862,(CBH_BIFL2:0.0000011704,CBH_BIFLN:0.0040108613):0.0223823789):0.3422459941,(((((MGV__MGV-GENOME-0232472_46:0.0000011704,MGV__MGV-GENOME-0231942_46:0.0000011704):0.0041967096,(MGV__MGV-GENOME-0275990_50:0.0042037593,MGV__MGV-GENOME-0127585_32:0.0000011704):0.0042254105):0.0042338055,MGV__MGV-GENOME-0159944_2:0.0000011704):0.0000011704,HOST__GUT_GENOME143514__GUT_GENOME143514_00856:0.0000011704):0.4005234085,CBH_BIFA0:0.5842480939):0.0875493517):0.3147533260,(CBH_LACAI:0.0314033460,CBH_LACGA:0.0341587382):0.4444463031):0.3051897291,((((((HOST__GUT_GENOME096063__GUT_GENOME096063_00340:0.5241510722,PAC_PECAS:0.5257814381):2.8303310167,((((((ASAH1_BALAS:0.0906669974,ASAH1_BOVIN:0.0616064669):0.0403573599,(ASAH1_HETGA:0.1352611674,(ASAH1_MOUSE:0.0565565837,ASAH1_RAT:0.0296654769):0.0589861839):0.0367616470):0.0451722331,((ASAH1_HUMAN:0.0059720151,ASAH1_PANTR:0.0058481341):0.0239046226,ASAH1_MACFA:0.0302359364):0.0177394192):0.3409291630,(ASAH1_CAEEL:0.7045227906,ASAH2_CAEEL:1.1782258005):0.3819488414):0.6990295325,(((NAAA_CAVPO:0.1207587940,(NAAA_MOUSE:0.0399743528,NAAA_RAT:0.0427506800):0.0962134748):0.0236704109,NAAA_RABIT:0.0821277696):0.0224245812,NAAA_HUMAN:0.0692937073):0.7567100349):0.0000033587,NAAA_CAEEL:1.1586785729):4.5376148725):0.0000034074,PAC_LYSSH:0.6726012205):0.1728965431,Y284L_PBCV1:1.7687304525):0.0310695867,PAC_BACSU:0.6811994755):0.4105683084,CBH_CLOPE:0.5515105304):0.1620432638):0.3874688414,GTDB__NZ_AYYT01000012.1_40381_39422:0.4070876650):0.1169869470,((((((GTDB__JAHLFT010000007.1_54331_55275:0.1077149715,(GTDB__CAJMMO010000001.1_184019_184963:0.2022207690,GTDB__NZ_BALY01000044.1_9421_8477:0.0888040751):0.0456473789):0.0207336864,(GTDB__NZ_AZFM01000007.1_1039_86:0.1243127045,((GTDB__NZ_AZEL01000083.1_24963_23989:0.1214934407,(((GTDB__NZ_AZFO01000002.1_29380_30354:0.0935357057,GTDB__NZ_CP139575.1_945434_946408:0.0744164085):0.0266290225,GTDB__NZ_CP072197.1_1318501_1319475:0.0817358890):0.0134104233,GTDB__NZ_CP017706.1_1988807_1987833:0.0486846905):0.0231688834):0.0583399273,GTDB__NZ_ML136898.1_14367_13402:0.2414773917):0.0237915890):0.0109655992):0.0399431088,((GTDB__NZ_VLLR01000001.1_1024947_1025903:0.2519025112,GTDB__NZ_CALPCQ010000020.1_26935_27891:0.2182546257):0.0332094401,GTDB__NZ_JBCLTD010000008.1_68005_67031:0.1445325626):0.0872020848):0.0602506957,(((GTDB__JAHLFK010000004.1_22155_23117:0.2047189475,((GTDB__NZ_CP081855.1_1010653_1011609:0.1062218759,GTDB__NZ_CANDNW010000007.1_63940_62966:0.0713417724):0.0638783926,GTDB__NZ_CANCWK010000035.1_3619_4593:0.0937116669):0.0567349141):0.0471559801,GTDB__NZ_FTOY01000011.1_693165_692191:0.0997094475):0.0305032225,(GTDB__NZ_JACIVB010000012.1_31928_30954:0.0888403587,(GTDB__NZ_JACIVF010000053.1_145492_146466:0.0876569403,(GTDB__NZ_BMDS01000002.1_177095_178069:0.1017482067,(GTDB__NZ_JAJGTZ010000044.1_47718_48680:0.0614627759,GTDB__NZ_LN887312.1_63918_62974:0.0323822938):0.0204747221):0.0236720034):0.0089358100):0.1516701714):0.1438199871):0.0743744668,((GTDB__DXFH01000018.1_1716_2669:0.0663803520,GTDB__NZ_JQBW01000010.1_628302_627349:0.0799841260):0.0781692237,(((GTDB__DXAD01000111.1_10881_9910:0.1079017694,GTDB__NZ_CAKPYE010000002.1_247875_246892:0.1736433288):0.0012674341,GTDB__NZ_CALPCI010000001.1_547050_546067:0.1406437398):0.0138337317,GTDB__NZ_GG698807.1_85968_84985:0.0757317128):0.1946582249):0.1513725331):0.0406689951,(GTDB__NZ_AZFK01000085.1_1829_849:0.1871616772,GTDB__NZ_CANCWQ010000009.1_4549_5526:0.1670223653):0.0759779544):0.1090844959):0.0644379824):0.0443020809,((CBH_LACPL:0.0002846364,GTDB__NZ_CP039121.1_143322_144278:0.0184713564):0.2396920610,GTDB__NZ_KE136351.1_29805_28834:0.2699180417):0.0520742462):0.0379521631,GTDB__NZ_JALAHI010000061.1_1473_502:0.0901968240):0.0264132806,GTDB__NZ_JARJAP010000005.1_10583_9612:0.1811565088):0.0400420942,(HOST__GUT_GENOME103721__GUT_GENOME103721_00471:0.0000011704,GTDB__NZ_CP118962.1_428454_429425:0.0000011704):0.1394658123):0.0249620688,GTDB__NZ_JAAKDW010000026.1_11944_10973:0.0504163211):0.0206824498,(UHGV-0474209_17:0.0000011704,CAND__B_G23J:0.0000011704):0.0369830022):0.0140504941,UHGV-2177238_22:0.0000011704):0.0000011704,((CAND__A_AZJ1:0.0000011704,GTDB__NZ_CP118955.1_875243_876214:0.0036903169):0.0036605625,HOST__GUT_GENOME141586__GUT_GENOME141586_01911:0.0000011704):0.0000011704);
+
+
+USER TREES
+----------
+
+See AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -29430.58244       0   0.906 +  0.915 +      1 +     0.905 +        1 + 
+  2 -31033.12346  1602.5       0 -      0 -      0 -         0 - 1.48e-11 - 
+  3 -29489.49221   58.91  0.0848 + 0.0853 +  0.343 +    0.0854 +   0.0941 + 
+  4 -29507.85139  77.269  0.0092 - 0.0199 -  0.217 +   0.00922 -   0.0256 - 
+  5 -29827.56038  396.98       0 -      0 -      0 - 6.16e-118 - 0.000229 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t AU.treefile -m "LG+I{0.0152231}+R5{0.0750274,0.106297,0.230167,0.30551,0.304686,0.617716,0.268506,1.40261,0.10639,3.35451}" --length 274
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s trimmed.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s trimmed.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 23 15:33:56 2026
+Total CPU time used: 140 seconds (0h:2m:19s)
+Total wall-clock time used: 19.1 seconds (0h:0m:19s)
+

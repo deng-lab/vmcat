@@ -1,0 +1,6 @@
+tree_index	hypothesis	constraint_definition	p_AU_plain	decision_alpha_0.05
+1	H0	Unconstrained maximum-likelihood tree (LG+I+R5; 166 leaves, 274 trimmed sites)	1.0	reference
+2	H1	All phage-associated BSH leaves constrained monophyletic (original viral/bacterial labels)	1.48e-11	rejected
+3	H2	Alpha viral clade constrained monophyletic	0.0941	not_rejected
+4	H3	Beta + gamma viral clades constrained monophyletic	0.0256	rejected
+5	H4	Seven UHGV vector-gate-passing viral representatives constrained monophyletic	0.000229	rejected

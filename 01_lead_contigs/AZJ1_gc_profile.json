@@ -1,0 +1,21 @@
+{
+ "insertion": [
+  20760,
+  22697
+ ],
+ "insertion_bp": 1938,
+ "insertion_gc": 29.2,
+ "backbone_minus_insertion_bp": 28836,
+ "backbone_gc": 35.1,
+ "whole_contig_gc": 34.7,
+ "insertion2": [
+  19618,
+  20611
+ ],
+ "insertion2_gc": 31.0,
+ "cbh_cds": [
+  21475,
+  22449
+ ],
+ "cbh_gc": 30.6
+}

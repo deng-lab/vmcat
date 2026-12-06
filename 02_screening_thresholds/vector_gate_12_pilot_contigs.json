@@ -1,0 +1,122 @@
+[
+ {
+  "contig": "G23J_8062V__NODE_17_length_41882_cov_3.759902-cat_1",
+  "bp": 41882,
+  "n_genes": 55,
+  "n_phrog": 47,
+  "phrog_frac": 0.855,
+  "v_median": 10.0,
+  "n_vscore_ge_8": 26,
+  "group": "control_cbh"
+ },
+ {
+  "contig": "AZJ1_V__NODE_94_length_30774_cov_59.433936-cat_1",
+  "bp": 30774,
+  "n_genes": 39,
+  "n_phrog": 27,
+  "phrog_frac": 0.692,
+  "v_median": 10.0,
+  "n_vscore_ge_8": 19,
+  "group": "control_cbh"
+ },
+ {
+  "contig": "MixRN7_V4__NODE_162_length_5358_cov_1.916524-cat_2",
+  "bp": 5358,
+  "n_genes": 8,
+  "n_phrog": 1,
+  "phrog_frac": 0.125,
+  "v_median": 3.38,
+  "n_vscore_ge_8": 2,
+  "group": "control_cbh"
+ },
+ {
+  "contig": "G21F_7947_V5__NODE_1044_length_6600_cov_1.823104-cat_2",
+  "bp": 6600,
+  "n_genes": 8,
+  "n_phrog": 0,
+  "phrog_frac": 0.0,
+  "v_median": 2.57,
+  "n_vscore_ge_8": 2,
+  "group": "control_cbh"
+ },
+ {
+  "contig": "G21F_7878_V2__NODE_516_length_10358_cov_1.447022-cat_2",
+  "bp": 10358,
+  "n_genes": 9,
+  "n_phrog": 4,
+  "phrog_frac": 0.444,
+  "v_median": 5.02,
+  "n_vscore_ge_8": 3,
+  "group": "target"
+ },
+ {
+  "contig": "AZV1_V__NODE_72_length_37530_cov_2.196067-cat_2",
+  "bp": 37530,
+  "n_genes": 27,
+  "n_phrog": 8,
+  "phrog_frac": 0.296,
+  "v_median": 1.2,
+  "n_vscore_ge_8": 7,
+  "group": "target"
+ },
+ {
+  "contig": "G01M_8653_V__NODE_68_length_43734_cov_6.658485-cat_2",
+  "bp": 43734,
+  "n_genes": 40,
+  "n_phrog": 11,
+  "phrog_frac": 0.275,
+  "v_median": 1.57,
+  "n_vscore_ge_8": 11,
+  "group": "target"
+ },
+ {
+  "contig": "BAX2_V__NODE_311_length_6941_cov_1.447238-cat_2",
+  "bp": 6941,
+  "n_genes": 5,
+  "n_phrog": 1,
+  "phrog_frac": 0.2,
+  "v_median": 0.47,
+  "n_vscore_ge_8": 1,
+  "group": "target"
+ },
+ {
+  "contig": "BAF3_V__NODE_17_length_77772_cov_3.675859-cat_2",
+  "bp": 77772,
+  "n_genes": 91,
+  "n_phrog": 17,
+  "phrog_frac": 0.187,
+  "v_median": 2.57,
+  "n_vscore_ge_8": 23,
+  "group": "target"
+ },
+ {
+  "contig": "G23J_7936V__NODE_211_length_8736_cov_1.773764-cat_2",
+  "bp": 8736,
+  "n_genes": 9,
+  "n_phrog": 1,
+  "phrog_frac": 0.111,
+  "v_median": 1.03,
+  "n_vscore_ge_8": 2,
+  "group": "target"
+ },
+ {
+  "contig": "AZP2_V__NODE_31_length_50125_cov_11.742874-cat_4",
+  "bp": 50125,
+  "n_genes": 42,
+  "n_phrog": 4,
+  "phrog_frac": 0.095,
+  "v_median": 0.7,
+  "n_vscore_ge_8": 6,
+  "group": "target"
+ },
+ {
+  "contig": "G21F_7946_V4__NODE_72_length_10699_cov_1.468585-cat_2",
+  "bp": 10699,
+  "n_genes": 15,
+  "n_phrog": 0,
+  "phrog_frac": 0.0,
+  "v_median": 0.28,
+  "n_vscore_ge_8": 2,
+  "group": "target"
+ }
+]

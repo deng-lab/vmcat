@@ -1,0 +1,96 @@
+{
+ "AZJ1": {
+  "seam_21058": {
+   "coord": 21058,
+   "cross_read_20": 106,
+   "cross_read_30": 87,
+   "cross_read_40": 73,
+   "cross_read_50": 53,
+   "cross_read_60": 30,
+   "cross_read_70": 7,
+   "bridge_pair": 33
+  },
+  "terminase_region_8000": {
+   "coord": 8000,
+   "cross_read_20": 127,
+   "cross_read_30": 108,
+   "cross_read_40": 82,
+   "cross_read_50": 64,
+   "cross_read_60": 37,
+   "cross_read_70": 17,
+   "bridge_pair": 34
+  },
+  "tail_region_13000": {
+   "coord": 13000,
+   "cross_read_20": 91,
+   "cross_read_30": 74,
+   "cross_read_40": 54,
+   "cross_read_50": 42,
+   "cross_read_60": 24,
+   "cross_read_70": 6,
+   "bridge_pair": 57
+  },
+  "within_endolysin_19000": {
+   "coord": 19000,
+   "cross_read_20": 129,
+   "cross_read_30": 105,
+   "cross_read_40": 82,
+   "cross_read_50": 58,
+   "cross_read_60": 29,
+   "cross_read_70": 9,
+   "bridge_pair": 25
+  },
+  "within_integrase_24500": {
+   "coord": 24500,
+   "cross_read_20": 94,
+   "cross_read_30": 83,
+   "cross_read_40": 70,
+   "cross_read_50": 50,
+   "cross_read_60": 30,
+   "cross_read_70": 12,
+   "bridge_pair": 35
+  }
+ },
+ "G23J": {
+  "cbh_start_6282": {
+   "coord": 6282,
+   "cross_read_20": 9,
+   "cross_read_30": 9,
+   "cross_read_40": 7,
+   "cross_read_50": 4,
+   "cross_read_60": 2,
+   "cross_read_70": 0,
+   "bridge_pair": 3
+  },
+  "cbh_end_7256": {
+   "coord": 7256,
+   "cross_read_20": 3,
+   "cross_read_30": 2,
+   "cross_read_40": 2,
+   "cross_read_50": 2,
+   "cross_read_60": 2,
+   "cross_read_70": 0,
+   "bridge_pair": 4
+  },
+  "transposase_end_5921": {
+   "coord": 5921,
+   "cross_read_20": 12,
+   "cross_read_30": 10,
+   "cross_read_40": 8,
+   "cross_read_50": 5,
+   "cross_read_60": 3,
+   "cross_read_70": 2,
+   "bridge_pair": 4
+  },
+  "endolysin_start_7725": {
+   "coord": 7725,
+   "cross_read_20": 11,
+   "cross_read_30": 9,
+   "cross_read_40": 6,
+   "cross_read_50": 5,
+   "cross_read_60": 2,
+   "cross_read_70": 0,
+   "bridge_pair": 2
+  }
+ }
+}
